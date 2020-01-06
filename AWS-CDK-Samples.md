@@ -8,3 +8,7 @@
 # Slides
 
 * [Infrastructure-is-Code-with-the-AWS-CDK](https://pages.awscloud.com/Infrastructure-is-Code-with-the-AWS-CDK_2019_0805-DEV_OD.html)
+
+# Learn
+
+* [Reinvent -> Thorsten Höger](https://reinvent.awsevents.com/learn/guides/thorsten_hoger/)
