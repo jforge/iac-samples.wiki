@@ -12,3 +12,11 @@
 # Learn
 
 * [Reinvent -> Thorsten Höger](https://reinvent.awsevents.com/learn/guides/thorsten_hoger/)
+* Codecentric Blog
+  * [AWS CDK Part 1 - How to create a custom VPC](https://blog.codecentric.de/en/2019/09/aws-cdk-create-custom-vpc/)
+  * [AWS CDK Part 2 - How to create a S3 Bucket](https://blog.codecentric.de/en/2019/10/aws-cdk-part-2-s3-bucket/)
+  * [AWS CDK Part 3 - How to create a RDS instance](https://blog.codecentric.de/en/2019/11/aws-cdk-part-3-how-to-create-an-rds-instance/)
+  * [AWS CDK Part 4 - How to create Lambdas](https://blog.codecentric.de/en/2019/11/aws-cdk-part-4-create-lambdas/)
+  * [AWS CDK Part 5 - How to create a step function](https://blog.codecentric.de/en/2019/11/aws-cdk-part-5-create-step-functions//)
+  * [AWS CDK Part 6 - Lessons Learned](https://blog.codecentric.de/en/2019/11/aws-cdk-part-6-lessons-learned/)
+
