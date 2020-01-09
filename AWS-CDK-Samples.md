@@ -6,6 +6,10 @@
 * [Creating a Serverless Application Using the AWS CDK](https://docs.aws.amazon.com/cdk/latest/guide/serverless_example.html)
 * [Image recognition service for re:Invent 2019 DOP336 session](https://github.com/aws-samples/reinvent-2019-dop336)
 
+## CDK vs. *
+
+* [The serverless Kingslayer - Migration from Serverless to CDK](https://aws-blog.de/2019/07/the-serverless-kingslayer-migration-from-serverless-to-cdk.html)
+
 # Slides
 
 * [Infrastructure-is-Code-with-the-AWS-CDK](https://pages.awscloud.com/Infrastructure-is-Code-with-the-AWS-CDK_2019_0805-DEV_OD.html)
