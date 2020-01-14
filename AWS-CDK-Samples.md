@@ -17,6 +17,7 @@
 # Learn
 
 * [Introduction to AWS CDK](https://labs.consol.de/development/2019/11/04/introduction-to-aws-cdk.html)
+* [How to create CDK Constructs](https://www.matthewbonig.com/2020/01/11/creating-constructs/)
 * [Reinvent -> Thorsten Höger](https://reinvent.awsevents.com/learn/guides/thorsten_hoger/)
 * Codecentric Blog
   * [AWS CDK Part 1 - How to create a custom VPC](https://blog.codecentric.de/en/2019/09/aws-cdk-create-custom-vpc/)
