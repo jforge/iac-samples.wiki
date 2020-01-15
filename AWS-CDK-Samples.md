@@ -5,6 +5,7 @@
 * [A Node.js introduction to Amazon Simple Queue Service (SQS)](https://medium.com/@drwtech/a-node-js-introduction-to-amazon-simple-queue-service-sqs-9c0edf866eca)
 * [Creating a Serverless Application Using the AWS CDK](https://docs.aws.amazon.com/cdk/latest/guide/serverless_example.html)
 * [Image recognition service for re:Invent 2019 DOP336 session](https://github.com/aws-samples/reinvent-2019-dop336)
+* [Some Serverless Constructs](https://github.com/made2591/immutable.templates)
 
 ## CDK vs. *
 
