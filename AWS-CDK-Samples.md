@@ -17,6 +17,7 @@
 # Learn
 
 * [Introduction to AWS CDK](https://labs.consol.de/development/2019/11/04/introduction-to-aws-cdk.html)
+* [AWS CDK | Bring the power of programming language to your IaC](https://medium.com/@asrathore08/aws-cdk-bring-the-power-of-programming-language-to-your-iac-3d0a6ebe39ff)
 * [How to create CDK Constructs](https://www.matthewbonig.com/2020/01/11/creating-constructs/)
 * [Testing infrastructure with AWS CDK](https://aws.amazon.com/de/blogs/developer/testing-infrastructure-with-the-aws-cloud-development-kit-cdk/)
 * [Reinvent -> Thorsten Höger](https://reinvent.awsevents.com/learn/guides/thorsten_hoger/)
