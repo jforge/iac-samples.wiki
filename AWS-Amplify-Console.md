@@ -9,4 +9,4 @@
 * [AWS Amplify Console and Triggering a Build from an API Endpoint](https://medium.com/ansira-development/aws-amplify-console-and-triggering-a-build-from-an-api-endpoint-cff5f99a5a7f)
 
 * [Deploy a VueJS app with the Amplify Console using AWS CloudFormation]()
-* [How to deploy a custom domain with the Amplify Console] https://read.acloud.guru/how-to-deploy-a-custom-domain-with-the-amplify-console-a884b6a3c0fc
+* [How to deploy a custom domain with the Amplify Console](https://read.acloud.guru/how-to-deploy-a-custom-domain-with-the-amplify-console-a884b6a3c0fc)
