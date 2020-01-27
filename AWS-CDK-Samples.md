@@ -30,4 +30,4 @@
   * [AWS CDK Part 4 - How to create Lambdas](https://blog.codecentric.de/en/2019/11/aws-cdk-part-4-create-lambdas/)
   * [AWS CDK Part 5 - How to create a step function](https://blog.codecentric.de/en/2019/11/aws-cdk-part-5-create-step-functions//)
   * [AWS CDK Part 6 - Lessons Learned](https://blog.codecentric.de/en/2019/11/aws-cdk-part-6-lessons-learned/)
-
+* [Boost your infrastructure with CDK](https://aws.amazon.com/de/blogs/aws/boost-your-infrastructure-with-cdk/)
