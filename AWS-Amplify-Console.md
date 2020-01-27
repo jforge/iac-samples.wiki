@@ -5,7 +5,7 @@
 ## Amplify Docs
 * [Cloudformation Resource Type Reference](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/AWS_Amplify.html)
 * [AWS CDK Amplify Console API](https://docs.aws.amazon.com/cdk/api/latest/docs/aws-amplify-readme.html)
-* [AWS Amplify Console User Guid](https://github.com/awsdocs/aws-amplify-console-user-guide/blob/master/doc_source/getting-started.rst)
+* [AWS Amplify Console User Guide](https://github.com/awsdocs/aws-amplify-console-user-guide/blob/master/doc_source/getting-started.rst)
 * [AWS Amplify FAQ](https://aws.amazon.com/de/amplify/console/faqs/)
 * [Amplify Build Settings](https://docs.aws.amazon.com/amplify/latest/userguide/build-settings.html)
 
